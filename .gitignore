@@ -1,0 +1,11 @@
+# Course materials & private screenshots (excluded from public repo)
+*.pdf
+typy zadan.jpg
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
