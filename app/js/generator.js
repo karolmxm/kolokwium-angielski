@@ -244,7 +244,7 @@
       titlePl: 'Test jednokrotnego wyboru (ABCD)',
       shortLabel: 'Test ABCD',
       instructionPl:
-        'Wybierz jedną poprawną odpowiedź (A, B, C lub D) pasującą do zdania lub pytania.'
+        'Wybierz jeden wyraz (A, B, C lub D), którym należy uzupełnić lukę w zdaniu.'
     },
     contextFill: {
       titlePl: 'Wstaw podane wyrazy w kontekst (Bank słów)',

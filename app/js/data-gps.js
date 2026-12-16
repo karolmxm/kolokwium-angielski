@@ -499,177 +499,175 @@ window.EXAM_DATA.gps = {
     }
   ],
 
-  // ZADANIE 4: ABCD
+  // ZADANIE 4: ABCD (uzupełnianie luk w zdaniach pojedynczym wyrazem)
   abcd: [
     {
       id: 'gps-mc-1',
-      question: 'Typical civilian handheld GPS receivers are usually accurate to about ______.',
-      options: ['50 centimetres', '5 metres', '50 metres', '1 centimetre'],
-      correctIndex: 1,
-      explanation: 'Fast Facts & p. 1: typowe cywilne odbiorniki mają dokładność ok. 5 m, a zaawansowane do 1 cm.'
-    },
-    {
-      id: 'gps-mc-2',
-      question: 'Highly advanced, expensive GPS receivers can provide positions accurate to within ______.',
-      options: ['a centimetre', 'half a metre', 'five metres', 'a kilometre'],
-      correctIndex: 0,
-      explanation: 'Strona 1: „capable of providing positions accurate to within a centimetre”.'
-    },
-    {
-      id: 'gps-mc-3',
       question: 'An alarm sounds to warn the crew and ______ the boat from drifting unnoticed.',
       options: ['ensures', 'allows', 'prevents', 'enables'],
       correctIndex: 2,
       explanation: 'Cambridge Ex 4a: prevent sth from -ing (powstrzymywać przed czymś).'
     },
     {
-      id: 'gps-mc-4',
+      id: 'gps-mc-2',
       question: 'The GPS constellation consists of 30 dedicated satellites which ______ receivers can function anywhere on Earth.',
       options: ['prevent', 'ensure', 'allow', 'enable'],
       correctIndex: 1,
       explanation: 'Cambridge Ex 4c: ensure + zdanie podrzędne (bez „to” i bez dopełnienia „you to”).'
     },
     {
-      id: 'gps-mc-5',
+      id: 'gps-mc-3',
       question: 'To ______ errors from occurring due to external factors, the device receives four separate signals.',
       options: ['ensure', 'enable', 'prevent', 'allow'],
       correctIndex: 2,
       explanation: 'Cambridge Ex 4c: prevent errors from occurring.'
     },
     {
-      id: 'gps-mc-6',
-      question: 'Which verb is a direct synonym of „makes sure”?',
-      options: ['allows', 'prevents', 'ensures', 'enables'],
+      id: 'gps-mc-4',
+      question: 'There is a special setting on the GPS unit that ______ it to detect unexpected movement.',
+      options: ['prevents', 'ensures', 'allows', 'stops'],
       correctIndex: 2,
-      explanation: 'Cambridge Ex 4b: ensures = makes sure; allows/enables = permits; prevents = stops.'
+      explanation: 'Cambridge Ex 4a #1: allows it to detect movement (allow + dopełnienie + to).'
+    },
+    {
+      id: 'gps-mc-5',
+      question: 'High-accuracy marine GPS ______ captains to navigate safely through unfamiliar harbours.',
+      options: ['ensures', 'prevents', 'enables', 'stops'],
+      correctIndex: 2,
+      explanation: 'Cambridge Ex 4a–c: enable + dopełnienie + to (umożliwiać komuś coś).'
+    },
+    {
+      id: 'gps-mc-6',
+      question: 'Receiving four separate satellite signals ______ extremely precise positioning.',
+      options: ['prevents', 'ensures', 'allows', 'permits'],
+      correctIndex: 1,
+      explanation: 'Cambridge Ex 4c (4): ensure extremely precise positioning (= makes sure).'
     },
     {
       id: 'gps-mc-7',
-      question: 'Which GPS application corresponds to „setting out positions and levels of new structures”?',
-      options: ['Geological exploration', 'Civil engineering', 'Topographical surveying', 'Avionics equipment'],
-      correctIndex: 1,
-      explanation: 'Cambridge Ex 3a: civil engineering = setting out positions and levels of new structures.'
-    },
-    {
-      id: 'gps-mc-8',
-      question: 'Which GPS application corresponds to „applications in mining and the oil industry”?',
-      options: ['Maritime applications', 'Topographical surveying', 'Civil engineering', 'Geological exploration'],
-      correctIndex: 3,
-      explanation: 'Cambridge Ex 3a: geological exploration = applications in mining and the oil industry.'
-    },
-    {
-      id: 'gps-mc-9',
-      question: 'In marine operations, GPS is used to position and map ______ in rivers, wharfs and sandbars.',
-      options: ['dredging', 'sowing', 'drilling', 'roaming'],
-      correctIndex: 0,
-      explanation: 'Strona 1 (Marine): „position and map dredging operations in rivers, wharfs and sandbars”.'
-    },
-    {
-      id: 'gps-mc-10',
-      question: 'Why does GPS help farmers continue working in fog and darkness?',
-      options: [
-        'It warms up the soil automatically.',
-        'Machinery is guided by GPS position instead of visual references.',
-        'It eliminates the need for tractors.',
-        'It turns off obstacle alarms during harvest.'
-      ],
-      correctIndex: 1,
-      explanation: 'Strona 1 (Farming): maszyny są prowadzone wg pozycji GPS zamiast punktów wizualnych.'
-    },
-    {
-      id: 'gps-mc-11',
-      question: 'How has GPS improved animal tracking compared with traditional metal or plastic bands?',
-      options: [
-        'Animals no longer need to wear any device.',
-        'GPS collars automatically log movement and transmit data via satellite without relocating the animal.',
-        'GPS bands only work underwater.',
-        'Scientists must follow every animal on foot.'
-      ],
-      correctIndex: 1,
-      explanation: 'Strona 2 (Science): GPS collars/tags automatycznie zapisują i przesyłają ruch przez satelitę.'
-    },
-    {
-      id: 'gps-mc-12',
-      question: 'What historic surveying requirement has been reduced by high-accuracy GPS receivers?',
-      options: ['Digital mapping software', 'Line-of-sight between instruments', 'Reference markers', 'Tectonic bedrock'],
-      correctIndex: 1,
-      explanation: 'Strona 2 (Surveying): „historically required line-of-sight between their instruments”.'
-    },
-    {
-      id: 'gps-mc-13',
-      question: 'Who originally developed the GPS system?',
-      options: [
-        'The Australian Defence Force',
-        'NASA’s Space Elevator team',
-        'The United States Department of Defence',
-        'Commercial airline operators'
-      ],
-      correctIndex: 2,
-      explanation: 'Strona 2 (Military): system GPS opracował US Department of Defence dla armii USA.'
-    },
-    {
-      id: 'gps-mc-14',
-      question: 'According to Fast Facts, what are GLONASS and GALILEO?',
-      options: [
-        'Types of marine dredging vessels',
-        'Satellite navigation networks developed by other countries',
-        'High-accuracy farming harvesters',
-        'Earth science sensors placed on glaciers'
-      ],
-      correctIndex: 1,
-      explanation: 'Fast Facts p. 1: sieci nawigacji satelitarnej innych krajów podobne do amerykańskiego GPS.'
-    },
-    {
-      id: 'gps-mc-15',
-      question: 'According to Fast Facts, high-accuracy GPS shows that Australia is moving ______.',
-      options: [
-        '5 metres per year south-west',
-        '7.3 cm per year north-easterly',
-        '1 cm per month north-west',
-        '73 cm per year east'
-      ],
-      correctIndex: 1,
-      explanation: 'Fast Facts #2: „Australia is moving 7.3 cm/year in a north-easterly direction”.'
-    },
-    {
-      id: 'gps-mc-16',
-      question: 'From the end-______ point of view, the key is to make GPS devices more user-friendly.',
+      question: 'From the end-______ point of view, ease of operation is now the main selling point.',
       options: ['use', 'uses', "user's", 'useful'],
       correctIndex: 2,
       explanation: "Cambridge Ex 2b: from the end-user's point of view."
     },
     {
-      id: 'gps-mc-17',
-      question: 'What are the two configurations in which surveyors can use GPS?',
-      options: [
-        'Civilian mode and wartime mode',
-        'Over a single point (reference marker) or in a moving configuration',
-        'Deep-water mode and shallow-water mode',
-        'Visual mode and radar mode'
-      ],
-      correctIndex: 1,
-      explanation: 'Strona 2 (Surveying): setup over a single point (reference marker) lub moving configuration.'
+      id: 'gps-mc-8',
+      question: 'Most GPS devices are already accurate enough, so manufacturers try to make them more ______.',
+      options: ['user-friendly', 'useful', 'using', 'used'],
+      correctIndex: 0,
+      explanation: 'Cambridge Ex 2b #3: „The key is to make them more user-friendly.”'
     },
     {
-      id: 'gps-mc-18',
+      id: 'gps-mc-9',
+      question: 'GPS has many associated applications and ______ related to navigating and tracking.',
+      options: ['users', 'uses', 'useful', 'using'],
+      correctIndex: 1,
+      explanation: 'Cambridge Ex 2b #1: „associated applications, uses that are related to navigating”.'
+    },
+    {
+      id: 'gps-mc-10',
+      question: 'Logistics companies build tracking systems you can ______ for monitoring delivery vehicles.',
+      options: ['user', 'useful', 'use', 'uses'],
+      correctIndex: 2,
+      explanation: 'Cambridge Ex 2b #2: „tracking systems you can use for monitoring delivery vehicles”.'
+    },
+    {
+      id: 'gps-mc-11',
+      question: 'Typical ______ handheld GPS receivers provide positions accurate to about 5 metres.',
+      options: ['civilian', 'tectonic', 'fertile', 'shallow'],
+      correctIndex: 0,
+      explanation: 'Strona 1: „Typical civilian handheld GPS receivers are usually accurate to about 5 metres”.'
+    },
+    {
+      id: 'gps-mc-12',
+      question: 'Highly advanced GPS receivers are capable of providing positions accurate to within a ______.',
+      options: ['centimetre', 'kilometre', 'mile', 'decade'],
+      correctIndex: 0,
+      explanation: 'Strona 1 & Fast Facts: zaawansowane odbiorniki GPS osiągają dokładność do 1 centymetra.'
+    },
+    {
+      id: 'gps-mc-13',
       question: 'GPS allows airline operators to pre-select the safest, fastest and most ______ routes.',
       options: ['fertile', 'fuel-efficient', 'shallow', 'tectonic'],
       correctIndex: 1,
       explanation: 'Strona 1 (Aviation): safest, fastest and most fuel-efficient routes.'
     },
     {
+      id: 'gps-mc-14',
+      question: 'In marine operations, GPS is used to position and map ______ operations in rivers, wharfs and sandbars.',
+      options: ['dredging', 'sowing', 'roaming', 'drifting'],
+      correctIndex: 0,
+      explanation: 'Strona 1 (Marine): „position and map dredging operations in rivers, wharfs and sandbars”.'
+    },
+    {
+      id: 'gps-mc-15',
+      question: 'Boats fitted with high-accuracy GPS can navigate shipping channels without hitting known ______.',
+      options: ['obstacles', 'glaciers', 'harvesters', 'collars'],
+      correctIndex: 0,
+      explanation: 'Strona 1 (Marine): „without running aground or hitting known obstacles”.'
+    },
+    {
+      id: 'gps-mc-16',
+      question: 'Farmers rely on repeat planting with GPS guidance to maximise their ______ production.',
+      options: ['crop', 'crust', 'route', 'soil'],
+      correctIndex: 0,
+      explanation: 'Strona 1 (Farming) & Task 2: maximise crop production.'
+    },
+    {
+      id: 'gps-mc-17',
+      question: 'Mapping soil sample locations allows farmers to see where their fields are most ______.',
+      options: ['fertile', 'shallow', 'civilian', 'underway'],
+      correctIndex: 0,
+      explanation: 'Strona 1 (Farming) & Task 1: fertile = capable of producing abundant crops.'
+    },
+    {
+      id: 'gps-mc-18',
+      question: 'In fog and darkness, GPS-guided agricultural machinery operates without needing ______ references.',
+      options: ['visual', 'tectonic', 'military', 'marine'],
+      correctIndex: 0,
+      explanation: 'Strona 1 (Farming): „guided by its GPS position instead of visual references”.'
+    },
+    {
       id: 'gps-mc-19',
-      question: 'Earth scientists install GPS receivers on solid ______ to study very slow changes in tectonic plate motion.',
-      options: ['sandbars', 'bedrock', 'wharfs', 'collars'],
-      correctIndex: 1,
-      explanation: 'Strona 2 (Science): „installed on solid bedrock to help understand… tectonic plate motion”.'
+      question: 'Today, scientists fit roaming animals with GPS ______ that automatically log movement via satellite.',
+      options: ['collars', 'harvesters', 'wharfs', 'glaciers'],
+      correctIndex: 0,
+      explanation: 'Strona 2 (Science) & Task 1: GPS collars or tags.'
     },
     {
       id: 'gps-mc-20',
-      question: 'GPS helps marine captains navigate through harbours without ______ or hitting known obstacles.',
-      options: ['running aground', 'sowing seeds', 'monitoring glaciers', 'launching rockets'],
+      question: 'Earth scientists install GPS receivers on solid ______ to study very slow tectonic plate motion.',
+      options: ['bedrock', 'sandbars', 'wharfs', 'collars'],
       correctIndex: 0,
-      explanation: 'Strona 1 (Marine): „without running aground or hitting known obstacles”.'
+      explanation: 'Strona 2 (Science): „installed on solid bedrock to help understand… tectonic plate motion”.'
+    },
+    {
+      id: 'gps-mc-21',
+      question: 'Scientists attach high-accuracy receivers to ______ and landslips to study how landscapes change.',
+      options: ['glaciers', 'harvesters', 'receivers', 'missiles'],
+      correctIndex: 0,
+      explanation: 'Strona 2 (Science) & Task 1: physical features such as glaciers or landslips.'
+    },
+    {
+      id: 'gps-mc-22',
+      question: 'A ______ is responsible for determining land boundaries and mapping the sea floor.',
+      options: ['surveyor', 'harvester', 'receiver', 'captain'],
+      correctIndex: 0,
+      explanation: 'Strona 2 (Surveying) & Task 1: surveyor = geodeta.'
+    },
+    {
+      id: 'gps-mc-23',
+      question: 'High-accuracy GPS has reduced the historical surveying need for direct ______ between instruments.',
+      options: ['line-of-sight', 'dredging', 'guidance', 'bedrock'],
+      correctIndex: 0,
+      explanation: 'Strona 2 (Surveying): „historically required line-of-sight between their instruments”.'
+    },
+    {
+      id: 'gps-mc-24',
+      question: 'The military fits GPS to vehicles and missiles to provide tracking and ______ in all weather conditions.',
+      options: ['guidance', 'dredging', 'planting', 'roaming'],
+      correctIndex: 0,
+      explanation: 'Strona 2 (Military) & Task 2: tracking and guidance.'
     }
   ],
 

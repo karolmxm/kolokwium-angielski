@@ -1,6 +1,7 @@
 # Course materials & private screenshots (excluded from public repo)
 *.pdf
-typy zadan.jpg
+*.jpg
+*.png
 
 # OS & editor files
 .DS_Store

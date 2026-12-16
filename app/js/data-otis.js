@@ -142,7 +142,7 @@ window.EXAM_DATA.otis = {
     'The emergency parachute attached to the top of a modern lift cabin.'
   ],
 
-  // ZADANIE 4: ABCD (Vocabulary, Emphasising adverbs, Gen2 facts, History)
+  // ZADANIE 4: ABCD (uzupełnianie luk w zdaniach pojedynczym wyrazem)
   abcd: [
     {
       id: 'otis-mc-1',
@@ -156,7 +156,7 @@ window.EXAM_DATA.otis = {
       question: 'The new flat-belt design ______ reduces vibration and wear.',
       options: ['completely', 'entirely', 'dramatically', 'totally'],
       correctIndex: 2,
-      explanation: 'Cambridge Ex 12c #2: „dramatically reduces vibration” (znacznie zmniejsza; nie da się zredukować drgań całkowicie w 100%).'
+      explanation: 'Cambridge Ex 12c #2: „dramatically reduces vibration” (znacznie zmniejsza; nie da się zredukować drgań w 100%).'
     },
     {
       id: 'otis-mc-3',
@@ -202,179 +202,143 @@ window.EXAM_DATA.otis = {
     },
     {
       id: 'otis-mc-9',
-      question: 'Which pair of emphasising adverbs are synonyms of „completely”?',
-      options: [
-        'considerably / dramatically',
-        'entirely / totally',
-        'exceptionally / highly',
-        'significantly / extremely'
-      ],
-      correctIndex: 1,
-      explanation: 'Cambridge Ex 12d: entirely / totally = completely.'
+      question: 'The flat, coated-steel belt ______ eliminates the metal-to-metal effect of older systems.',
+      options: ['totally', 'considerably', 'highly', 'exceptionally'],
+      correctIndex: 0,
+      explanation: 'Cambridge p. 10 & Ex 12d: „totally eliminates” (= completely eliminates).'
     },
     {
       id: 'otis-mc-10',
-      question: 'Which pair of emphasising adverbs are synonyms of „significantly”?',
-      options: [
-        'entirely / totally',
-        'exceptionally / highly',
-        'considerably / dramatically',
-        'completely / extremely'
-      ],
-      correctIndex: 2,
-      explanation: 'Cambridge Ex 12d: considerably / dramatically = significantly.'
+      question: 'Smooth crowned sheaves and minimal moving parts ______ reduce mechanical wear.',
+      options: ['completely', 'dramatically', 'entirely', 'totally'],
+      correctIndex: 1,
+      explanation: 'Cambridge p. 10: „dramatically reduce wear and increase durability”.'
     },
     {
       id: 'otis-mc-11',
-      question: 'Which pair of emphasising adverbs are synonyms of „extremely”?',
-      options: [
-        'exceptionally / highly',
-        'entirely / totally',
-        'considerably / dramatically',
-        'completely / significantly'
-      ],
-      correctIndex: 0,
-      explanation: 'Cambridge Ex 12d: exceptionally / highly = extremely.'
+      question: 'Coupled with a smooth-surface sheave, the Gen2™ lift runs ______ quietly.',
+      options: ['totally', 'entirely', 'exceptionally', 'completely'],
+      correctIndex: 2,
+      explanation: 'Cambridge p. 10: „exceptionally quiet operation” (exceptionally = extremely).'
     },
     {
       id: 'otis-mc-12',
-      question: 'How thick is the patented OTIS Gen2™ flat belt, and how long does it last compared to conventional steel cables?',
-      options: [
-        '10 mm thick; lasts twice as long',
-        '3 mm thick; lasts up to three times longer',
-        '15 mm thick; lasts five times longer',
-        '1 mm thick; lasts the same time'
-      ],
-      correctIndex: 1,
-      explanation: 'Cambridge p. 10 (OTIS text): „It is just 3mm thick. Yet it is stronger than conventional steel cables. It lasts up to three times longer.”'
+      question: 'Because the gearless drive sits inside the hoistway, it is ______ smaller than a conventional unit.',
+      options: ['entirely', 'completely', 'considerably', 'totally'],
+      correctIndex: 2,
+      explanation: 'Cambridge Ex 12d: ze stopniem wyższym (smaller) łączymy „considerably” lub „significantly”.'
     },
     {
       id: 'otis-mc-13',
-      question: 'Why is the Gen2™ system cleaner for the environment than conventional elevators?',
-      options: [
-        'It runs exclusively on solar panels.',
-        'Neither the belt nor the gearless machine with permanently sealed bearings requires any lubrication.',
-        'It uses biodegradable wooden sheaves.',
-        'It only operates in low-rise buildings.'
-      ],
-      correctIndex: 1,
-      explanation: 'Cambridge p. 10 (Protecting the environment): nie wymaga smarowania (no lubrication) dzięki uszczelnionym łożyskom i powlekanemu pasowi.'
+      question: 'The permanent-magnet synchronous motor is ______ energy-efficient compared with geared drives.',
+      options: ['totally', 'completely', 'highly', 'entirely'],
+      correctIndex: 2,
+      explanation: 'Cambridge p. 10: „The highly energy-efficient gearless machine”.'
     },
     {
       id: 'otis-mc-14',
-      question: 'By how much can the Gen2™ permanent-magnet synchronous motor reduce power consumption over conventional geared machines?',
-      options: ['Up to 10 percent', 'Up to 15 percent', 'Up to 50 percent', 'Up to 90 percent'],
+      question: 'With permanently sealed bearings, the Gen2™ system is ______ free of messy oil lubrication.',
+      options: ['highly', 'dramatically', 'entirely', 'considerably'],
       correctIndex: 2,
-      explanation: 'Cambridge p. 10: do 50% względem tradycyjnych maszyn z przekładnią (geared) i 15% względem innych maszyn z magnesami trwałymi.'
+      explanation: 'Cambridge Ex 12c–d: „entirely free of / from” (= completely).'
     },
     {
       id: 'otis-mc-15',
-      question: 'What does the OTIS Pulse™ system do?',
-      options: [
-        'Plays music inside the elevator to improve ride comfort.',
-        'Continuously monitors the status of the belts’ steel cords and automatically reports faults.',
-        'Lubricates the gearless machine every 24 hours.',
-        'Calculates passenger weight before closing the doors.'
-      ],
-      correctIndex: 1,
-      explanation: 'Cambridge p. 10 (Reliable by design): system Pulse™ stale monitoruje stan stalowych linek w pasach i automatycznie zgłasza usterki.'
-    },
-    {
-      id: 'otis-mc-16',
-      question: 'Where is the compact, energy-efficient Gen2™ machine installed?',
-      options: [
-        'In a separate rooftop machine room',
-        'Underground beneath the building',
-        'Inside the hoistway itself, eliminating the need for a machine room',
-        'Attached to the outside of the building'
-      ],
-      correctIndex: 2,
-      explanation: 'Cambridge p. 10: maszyna mieści się w samym szybie (hoistway), eliminując potrzebę maszynowni (machine room).'
-    },
-    {
-      id: 'otis-mc-17',
       question: 'The flat, coated-steel belt completely ______ the metal-to-metal effect of conventional systems.',
       options: ['enhances', 'eliminates', 'increases', 'seals'],
       correctIndex: 1,
-      explanation: 'Cambridge p. 10: „totally eliminates the metal-to-metal effect”.'
+      explanation: 'Cambridge p. 10: „totally eliminates the metal-to-metal effect” (eliminates = gets rid of).'
+    },
+    {
+      id: 'otis-mc-16',
+      question: 'The Gen2™ motor reduces power consumption by up to 50 percent over ______ geared machines.',
+      options: ['superior', 'enhanced', 'conventional', 'economical'],
+      correctIndex: 2,
+      explanation: 'Cambridge Ex 11b–c: conventional = standard, usual (tradycyjne maszyny z przekładnią).'
+    },
+    {
+      id: 'otis-mc-17',
+      question: 'When describing technical advantages, it helps to show performance that is ______ to the competition.',
+      options: ['conventional', 'superior', 'reduced', 'sealed'],
+      correctIndex: 1,
+      explanation: 'Cambridge Ex 12a (d): superior to the competition (lepszy od konkurencji).'
     },
     {
       id: 'otis-mc-18',
-      question: 'Which word is a synonym of „standard, usual”?',
-      options: ['superior', 'enhanced', 'conventional', 'economical'],
-      correctIndex: 2,
-      explanation: 'Cambridge Ex 11b: conventional = standard, usual.'
+      question: 'Neither the belt nor the gearless machine requires any ______, making it cleaner for the environment.',
+      options: ['lubrication', 'vibration', 'durability', 'inspection'],
+      correctIndex: 0,
+      explanation: 'Cambridge p. 10 (Protecting the environment): „requires no lubrication”.'
     },
     {
       id: 'otis-mc-19',
-      question: 'Which word means „a grooved wheel that helps guide and move an elevator’s belt or rope”?',
-      options: ['Hoistway', 'Sheave', 'Bearing', 'Cord'],
+      question: 'Long-lasting flat belts and minimal moving parts dramatically reduce ______ and increase efficiency.',
+      options: ['comfort', 'wear', 'safety', 'space'],
       correctIndex: 1,
-      explanation: 'OTIS PDF str. 3: Sheave = a grooved wheel that guides and moves an elevator’s belt or rope.'
+      explanation: 'Cambridge p. 10 (Reliable by design): „dramatically reduce wear”.'
     },
     {
       id: 'otis-mc-20',
+      question: 'To further ______ reliability and safety, Otis developed the automated Pulse™ monitoring system.',
+      options: ['reduce', 'eliminate', 'enhance', 'seal'],
+      correctIndex: 2,
+      explanation: 'Cambridge Ex 11c (5): „To further enhance reliability and safety”.'
+    },
+    {
+      id: 'otis-mc-21',
+      question: 'This ______ technology cuts building operating costs and frees up valuable space.',
+      options: ['outdated', 'enhanced', 'fragile', 'noisy'],
+      correctIndex: 1,
+      explanation: 'Cambridge p. 10: „This enhanced technology reduces building and system operating costs”.'
+    },
+    {
+      id: 'otis-mc-22',
+      question: 'The flexible flat belt enables a compact, ______ machine that uses far less electricity.',
+      options: ['conventional', 'energy-efficient', 'geared', 'visual'],
+      correctIndex: 1,
+      explanation: 'Cambridge Ex 11b: energy-efficient = has low energy consumption.'
+    },
+    {
+      id: 'otis-mc-23',
+      question: 'A smooth-surface crowned ______ guides the elevator belt quietly and improves ride comfort.',
+      options: ['hoistway', 'sheave', 'bearing', 'brake'],
+      correctIndex: 1,
+      explanation: 'OTIS PDF str. 3: sheave = koło cierne / krążek linowy prowadzący pas.'
+    },
+    {
+      id: 'otis-mc-24',
       question: 'The elevator moves up and down inside the ______, which is built into the building.',
-      options: ['sheave', 'flat belt', 'hoistway', 'bearing'],
+      options: ['sheave', 'belt', 'hoistway', 'bearing'],
       correctIndex: 2,
       explanation: 'OTIS PDF str. 3 Ex B #5: hoistway = szyb windowy.'
     },
     {
-      id: 'otis-mc-21',
+      id: 'otis-mc-25',
       question: 'The machine components are tightly ______ to prevent dust and moisture from causing damage.',
       options: ['coated', 'sealed', 'grooved', 'geared'],
       correctIndex: 1,
-      explanation: 'OTIS PDF str. 3 Ex B #10: tightly sealed = szczelnie zamknięte.'
-    },
-    {
-      id: 'otis-mc-22',
-      question: 'Where did Elisha Otis give his famous public demonstration of the safety brake in 1854?',
-      options: [
-        'The Eiffel Tower in Paris',
-        'The New York World’s Fair',
-        'The Empire State Building',
-        'The London Industrial Expo'
-      ],
-      correctIndex: 1,
-      explanation: 'OTIS PDF str. 2 (History of OTIS): publiczna demonstracja na New York World’s Fair w 1854 r.'
-    },
-    {
-      id: 'otis-mc-23',
-      question: 'Before Elisha Otis invented the safety brake, what were elevators mainly used for?',
-      options: [
-        'Transporting office workers in skyscrapers',
-        'Transporting freight and goods rather than people',
-        'Lifting spacecraft to orbit',
-        'Carrying tourists up observation towers'
-      ],
-      correctIndex: 1,
-      explanation: 'OTIS PDF str. 2 (True/False #2): przed hamulcem bezpieczeństwa windy służyły głównie do towarów, nie ludzi.'
-    },
-    {
-      id: 'otis-mc-24',
-      question: 'When did OTIS introduce the first electric elevator?',
-      options: ['1853', '1889', '1903', '1950'],
-      correctIndex: 1,
-      explanation: 'OTIS PDF str. 2: pierwsza winda elektryczna – 1889 (bezdźwigniowa/gearless traction – 1903, automatyczne bez operatorów – lata 50. XX w.).'
-    },
-    {
-      id: 'otis-mc-25',
-      question: 'What innovation did OTIS introduce in the 1950s?',
-      options: [
-        'The first wooden safety brake',
-        'The 3 mm polyurethane flat belt',
-        'Automatic elevators that no longer required human operators',
-        'Solar-powered elevators'
-      ],
-      correctIndex: 2,
-      explanation: 'OTIS PDF str. 2 (True/False #8): w latach 50. wprowadzono windy automatyczne niewymagające windziarzy.'
+      explanation: 'OTIS PDF str. 3 Ex B #10: tightly sealed = szczelnie zamknięte / uszczelnione.'
     },
     {
       id: 'otis-mc-26',
-      question: 'When describing technical advantages, it is useful to emphasise performance levels that make the technology ______ to the competition.',
-      options: ['conventional', 'superior', 'reduced', 'sealed'],
-      correctIndex: 1,
-      explanation: 'Cambridge Ex 12a (d): superior to the competition.'
+      question: 'The steel cords inside the flat belt are ______ with a protective polyurethane layer.',
+      options: ['coated', 'eliminated', 'geared', 'monitored'],
+      correctIndex: 0,
+      explanation: 'OTIS PDF str. 3 Ex B #4 & #8: coated with a protective layer.'
+    },
+    {
+      id: 'otis-mc-27',
+      question: 'Because the new drive machine is more ______, it fits inside the elevator shaft with no machine room.',
+      options: ['compact', 'conventional', 'noisy', 'fragile'],
+      correctIndex: 0,
+      explanation: 'OTIS PDF str. 3 Ex B #3: compact = small and space-saving.'
+    },
+    {
+      id: 'otis-mc-28',
+      question: 'In 1903, OTIS developed the ______ traction elevator, which made modern skyscrapers practical.',
+      options: ['gearless', 'wooden', 'manual', 'visual'],
+      correctIndex: 0,
+      explanation: 'OTIS PDF str. 2 (History of OTIS): gearless traction elevator developed in 1903.'
     }
   ],
 

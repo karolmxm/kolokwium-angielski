@@ -419,7 +419,7 @@ window.EXAM_DATA.space = {
     'A radio signal used to map soil fertility across agricultural fields.'
   ],
 
-  // ZADANIE 4 (dla Grupy B / treningu): ABCD (Ex 4 p. 6 + tekst i diagram)
+  // ZADANIE 4 (dla Grupy B / treningu): ABCD (uzupełnianie luk pojedynczym wyrazem)
   abcd: [
     {
       id: 'se-mc-1',
@@ -493,93 +493,87 @@ window.EXAM_DATA.space = {
     },
     {
       id: 'se-mc-11',
-      question: 'Approximately how high above Earth is geostationary orbit according to the article and diagram?',
-      options: ['100 km', '2,000 km', '20,000 km', '35,790 km'],
-      correctIndex: 3,
-      explanation: 'Strona 1–2: orbita geostacjonarna znajduje się na wysokości ok. 35 786–35 790 km.'
+      question: 'The upper end of the cable would be attached to a satellite in ______ orbit.',
+      options: ['geostationary', 'shallow', 'coastal', 'tidal'],
+      correctIndex: 0,
+      explanation: 'Strona 1–2: satellite in geostationary orbit (~35,790 km).'
     },
     {
       id: 'se-mc-12',
-      question: 'Why is a self-contained energy source (fuel or batteries) problematic for climber vehicles?',
-      options: [
-        'It cannot operate near the equator.',
-        'The heavy fuel or batteries add too much weight to power the vehicle.',
-        'It causes ocean currents around the base.',
-        'Batteries stop the counterweight from spinning.'
-      ],
-      correctIndex: 1,
-      explanation: 'Cambridge Ex 7a notes: self-contained energy source problematic due to weight (heavy fuel or batteries).'
+      question: 'A massive orbital ______ keeps the 35,786 km tether taut using centrifugal force.',
+      options: ['counterweight', 'pontoon', 'propeller', 'thruster'],
+      correctIndex: 0,
+      explanation: 'Diagram str. 2: Geostationary Station (Counterweight) utrzymuje linę napiętą.'
     },
     {
       id: 'se-mc-13',
-      question: 'What keeps the space elevator tether taut from above?',
-      options: [
-        'Traditional propellers',
-        'A massive counterweight station using centrifugal force',
-        'Stabilising pontoons in shallow water',
-        'Explosive rockets attached to the middle'
-      ],
-      correctIndex: 1,
-      explanation: 'Diagram str. 2: Geostationary Station (Counterweight) keeps the tether taut using centrifugal force.'
+      question: 'A self-contained energy source such as fuel or batteries is problematic mainly due to its ______.',
+      options: ['weight', 'altitude', 'friction', 'tension'],
+      correctIndex: 0,
+      explanation: 'Cambridge Ex 7a: „Self-contained energy source problematic, due to weight”.'
     },
     {
       id: 'se-mc-14',
-      question: 'Where should the base station ideally be located for maximum rotational speed?',
-      options: ['Near the North Pole', 'Near Earth’s equator', 'On top of a glacier', 'In Low Earth Orbit'],
-      correctIndex: 1,
-      explanation: 'Diagram str. 2: Equatorial Base Station – located near Earth’s equator for maximum rotational speed.'
+      question: 'For maximum rotational speed, the base station should be located near Earth’s ______.',
+      options: ['equator', 'glacier', 'bedrock', 'seabed'],
+      correctIndex: 0,
+      explanation: 'Diagram str. 2: Equatorial Base Station – located near Earth’s equator.'
     },
     {
       id: 'se-mc-15',
-      question: 'What is the main advantage of placing the offshore base station in deep water rather than shallow coastal water?',
-      options: [
-        'It is easier and cheaper to drill anchors.',
-        'Greater stability and fewer interruptions from tides, coastal weather and shipping lanes.',
-        'There are no ocean currents in deep water.',
-        'Traditional propellers work better in deep water.'
-      ],
-      correctIndex: 1,
-      explanation: 'Dialog str. 3: głęboka woda zapewnia większą stabilność i mniej zakłóceń (pływy, szlaki żeglugowe, wybrzeże).'
+      question: 'Lift vehicles would ______ the cable to carry satellites up into space.',
+      options: ['ascend', 'descend', 'anchor', 'drill'],
+      correctIndex: 0,
+      explanation: 'Strona 1 & Ex 2 #3: ascend the cable = wspinać się w górę po linie.'
     },
     {
       id: 'se-mc-16',
-      question: 'In 1979, who popularized the space elevator concept in the novel „The Fountains of Paradise”?',
-      options: ['Elisha Otis', 'Arthur C. Clarke', 'Isaac Newton', 'James Watt'],
-      correctIndex: 1,
-      explanation: 'Strona 1 (Space elevators: preparing for takeoff): Arthur C. Clarke, 1979.'
+      question: 'After delivering their payloads to orbit, climber vehicles would ______ back towards Earth.',
+      options: ['descend', 'ascend', 'launch', 'orbit'],
+      correctIndex: 0,
+      explanation: 'Strona 1 & Ex 2 #4: descend towards Earth = zjeżdżać z powrotem w dół.'
     },
     {
       id: 'se-mc-17',
-      question: 'According to the diagram, what is the Kármán line (100 km)?',
-      options: [
-        'The orbit of the International Space Station',
-        'The edge of space',
-        'The location of geostationary satellites',
-        'The maximum depth of the ocean floor'
-      ],
-      correctIndex: 1,
-      explanation: 'Diagram str. 2: 100 km – Kármán line (edge of space).'
+      question: 'The offshore structure must be strong enough to ______ enormous wind loads.',
+      options: ['withstand', 'descend', 'transmit', 'release'],
+      correctIndex: 0,
+      explanation: 'Słowniczek str. 12: „The structure must withstand...” (wytrzymywać obciążenia).'
     },
     {
       id: 'se-mc-18',
-      question: 'Which phrase correctly completes: „The structure must ______ enormous wind loads.”?',
-      options: ['ascend', 'withstand', 'descend', 'launch'],
-      correctIndex: 1,
-      explanation: 'Słowniczek str. 12: „The structure must withstand...” (Konstrukcja musi wytrzymywać...).'
-    },
-    {
-      id: 'se-mc-19',
-      question: 'Which phrase correctly completes: „The system must be capable ______ operating unmanned.”?',
-      options: ['to', 'for', 'of', 'with'],
-      correctIndex: 2,
+      question: 'The automated control system must be capable ______ operating climber vehicles unmanned.',
+      options: ['of', 'to', 'for', 'with'],
+      correctIndex: 0,
       explanation: 'Słowniczek str. 12 & Ex 2 #8: capable of + -ing.'
     },
     {
-      id: 'se-mc-20',
-      question: 'What material is highlighted on the diagram as ultra-strong and lightweight for the tether?',
-      options: ['Conventional steel ropes', 'Carbon nanotube composite', 'Solid bedrock', 'Polyurethane flat belts'],
-      correctIndex: 1,
+      id: 'se-mc-19',
+      question: 'Engineers propose making the ultra-strong, lightweight tether from carbon ______.',
+      options: ['nanotubes', 'pontoons', 'propellers', 'thrusters'],
+      correctIndex: 0,
       explanation: 'Diagram str. 2 & Słowniczek str. 10: carbon nanotubes (nanorurki węglowe).'
+    },
+    {
+      id: 'se-mc-20',
+      question: 'Because the cable is so heavy, traditional ______ would not generate enough thrust to move the base.',
+      options: ['propellers', 'satellites', 'payloads', 'nanotubes'],
+      correctIndex: 0,
+      explanation: 'Dialog str. 3–4: traditional propellers (tradycyjne śruby napędowe).'
+    },
+    {
+      id: 'se-mc-21',
+      question: 'Placing the base station in deep water reduces interruptions from tides and busy shipping ______.',
+      options: ['lanes', 'loads', 'orbits', 'ratios'],
+      correctIndex: 0,
+      explanation: 'Dialog str. 3–4: shipping lanes (szlaki żeglugowe).'
+    },
+    {
+      id: 'se-mc-22',
+      question: 'To power climber vehicles without heavy onboard batteries, engineers could ______ electricity wirelessly.',
+      options: ['transmit', 'anchor', 'descend', 'drill'],
+      correctIndex: 0,
+      explanation: 'Cambridge Ex 7a: „Transmit electricity wirelessly. But technique only at research stage.”'
     }
   ],
 
